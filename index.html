@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DepositGuard Lab</title>
+    <meta
+      name="description"
+      content="DepositGuard Lab helps freelancers, agencies, and consultants request deposits, protect kickoff dates, and set clean start-work boundaries."
+    />
+    <meta name="theme-color" content="#eef8e7" />
+    <meta property="og:title" content="DepositGuard Lab" />
+    <meta
+      property="og:description"
+      content="Generate deposit request emails, kickoff gatekeeping notes, and pay-to-start language without sounding awkward."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;700;800&family=Libre+Baskerville:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="glow glow-left"></div>
+    <div class="glow glow-right"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#top">
+        <span class="brand-mark">DG</span>
+        <span class="brand-copy">
+          <strong>DepositGuard Lab</strong>
+          <small>Kickoff Protection Tool</small>
+        </span>
+      </a>
+
+      <nav class="topnav">
+        <a href="#presets">Presets</a>
+        <a href="#builder">Builder</a>
+        <a href="#wallet">Crypto</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Small tool service 07</p>
+          <h1>Get the deposit before the kickoff turns into unpaid prep work.</h1>
+          <p class="lead">
+            DepositGuard Lab turns awkward start-work conversations into cleaner
+            deposit request emails, short chat nudges, and kickoff gatekeeping language
+            for freelancers, agencies, and consultants.
+          </p>
+
+          <div class="hero-actions">
+            <a class="primary-button" href="#builder">Open The Builder</a>
+            <button class="secondary-button" id="sampleButton" type="button">Load Sample Scenario</button>
+          </div>
+
+          <ul class="metric-grid">
+            <li>
+              <strong>Deposit</strong>
+              <span>request the upfront payment</span>
+            </li>
+            <li>
+              <strong>Kickoff</strong>
+              <span>protect the calendar slot</span>
+            </li>
+            <li>
+              <strong>Start</strong>
+              <span>tie work to cleared funds</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-panel">
+          <p class="panel-label">What This Tool Does</p>
+          <h2>Most margin leaks before delivery even starts. It leaks in all the unpaid setup that should have been behind a deposit.</h2>
+          <div class="panel-grid">
+            <article>
+              <h3>Request</h3>
+              <p>Choose the deposit scenario instead of improvising the same awkward message every time.</p>
+            </article>
+            <article>
+              <h3>Gate</h3>
+              <p>Separate discovery chatter from actual kickoff conditions and start dates.</p>
+            </article>
+            <article>
+              <h3>Protect</h3>
+              <p>Make the calendar slot, onboarding effort, and work start contingent on payment clearing.</p>
+            </article>
+            <article>
+              <h3>Monetize</h3>
+              <p>Use the free tool to sell payment-term rewrites, kickoff SOP packs, and contract cleanup.</p>
+            </article>
+          </div>
+        </aside>
+      </section>
+
+      <section class="preset-strip" id="presets">
+        <div class="section-head">
+          <p class="eyebrow">Deposit Presets</p>
+          <h2>Start from the start-work scenario instead of chasing money after the project already drifted open.</h2>
+        </div>
+        <div class="preset-grid" id="presetGrid"></div>
+      </section>
+
+      <section class="builder" id="builder">
+        <div class="builder-shell">
+          <form class="controls" id="depositForm">
+            <div class="section-head compact">
+              <p class="eyebrow">Deposit Builder</p>
+              <h2>Write the message that makes kickoff feel organized, paid, and easy to answer.</h2>
+            </div>
+
+            <label class="field">
+              <span>Deposit preset</span>
+              <select id="preset"></select>
+            </label>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>Client type</span>
+                <select id="clientType">
+                  <option value="founder">Founder</option>
+                  <option value="marketing">Marketing team</option>
+                  <option value="agency">Agency partner</option>
+                  <option value="operator">Operator</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Engagement type</span>
+                <select id="engagementType">
+                  <option value="sprint">One-off sprint</option>
+                  <option value="build">Project build</option>
+                  <option value="retainer">Monthly retainer</option>
+                  <option value="audit">Audit or strategy phase</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>Primary channel</span>
+                <select id="channel">
+                  <option value="email">Email</option>
+                  <option value="slack">Slack or chat</option>
+                  <option value="call">Live call</option>
+                  <option value="proposal">Proposal note</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Tone</span>
+                <select id="tone">
+                  <option value="calm">Calm and clear</option>
+                  <option value="warm">Warm and steady</option>
+                  <option value="firm">Firm and operational</option>
+                  <option value="direct">Direct and commercial</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>Deposit percent</span>
+                <input id="depositPercent" type="number" min="10" max="100" value="50" />
+              </label>
+
+              <label class="field">
+                <span>Message firmness</span>
+                <input id="firmness" type="range" min="1" max="5" value="3" />
+                <small><strong id="firmnessValue">Balanced</strong> push in the deposit language.</small>
+              </label>
+            </div>
+
+            <fieldset class="field checklist">
+              <legend>What to emphasize</legend>
+              <label><input type="checkbox" value="slot" /> calendar slot protection</label>
+              <label><input type="checkbox" value="onboarding" /> onboarding work before kickoff</label>
+              <label><input type="checkbox" value="scope" /> scope clarity before start</label>
+              <label><input type="checkbox" value="crypto" /> crypto payment option</label>
+              <label><input type="checkbox" value="timing" /> exact start timing</label>
+            </fieldset>
+
+            <label class="field">
+              <span>Context note</span>
+              <textarea
+                id="context"
+                rows="4"
+                placeholder="Optional: add the kickoff date, the client hesitation, or the boundary you want the message to make explicit."
+              ></textarea>
+            </label>
+          </form>
+
+          <section class="output">
+            <div class="section-head compact">
+              <p class="eyebrow">Output</p>
+              <h2>One full deposit email, one short chat nudge, one kickoff note, one clean CTA.</h2>
+            </div>
+
+            <div class="message-grid">
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Deposit Email</p>
+                    <h3 id="emailTitle">Start-work request</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="emailText" type="button">Copy</button>
+                </div>
+                <pre id="emailText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Short Nudge</p>
+                    <h3 id="chatTitle">Chat version</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="chatText" type="button">Copy</button>
+                </div>
+                <pre id="chatText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Kickoff Note</p>
+                    <h3 id="kickoffTitle">Gatekeeping language</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="kickoffText" type="button">Copy</button>
+                </div>
+                <pre id="kickoffText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Call Line</p>
+                    <h3>What to say live</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="callText" type="button">Copy</button>
+                </div>
+                <pre id="callText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Next Step</p>
+                    <h3>Cleaner close CTA</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="ctaText" type="button">Copy</button>
+                </div>
+                <pre id="ctaText"></pre>
+              </article>
+
+              <article class="message-card accent">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Crypto Checkout</p>
+                    <h3>Premium payment-terms support</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="paymentText" type="button">Copy</button>
+                </div>
+                <pre id="paymentText"></pre>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="ideas">
+        <div class="section-head">
+          <p class="eyebrow">How To Sell Around It</p>
+          <h2>Use the free tool as the hook, then sell the operating system behind a cleaner kickoff.</h2>
+        </div>
+        <div class="idea-grid">
+          <article>
+            <h3>Deposit Policy Pack</h3>
+            <p>Rewrite start-work terms, deposit clauses, and kickoff rules for your niche.</p>
+          </article>
+          <article>
+            <h3>Kickoff SOP Kit</h3>
+            <p>Build a cleaner sequence from signed proposal to cleared funds to scheduled kickoff.</p>
+          </article>
+          <article>
+            <h3>Payment Flow Audit</h3>
+            <p>Review where projects start too early and fix the messages, forms, and boundaries that cause it.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="wallet-strip" id="wallet">
+        <div>
+          <p class="eyebrow">Wallet</p>
+          <h2>Accept global crypto settlement for payment-term rewrites, kickoff templates, or deposit policy packs.</h2>
+        </div>
+        <div class="wallet-box">
+          <code id="walletAddress">0xB3e9568A9cbB624403743340358c85CCce130893</code>
+          <button id="copyWalletButton" type="button">Copy Wallet</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>DepositGuard Lab is a lightweight kickoff-protection surface for global service sellers.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
